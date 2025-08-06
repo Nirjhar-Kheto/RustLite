@@ -1,0 +1,9 @@
+E:\Nirjhar\com\Coding_Journey\WebDev\fullstack-rust-live\backend\target\debug\deps\postgres_types-2aae8b46db2becd2.d: C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\lib.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\pg_lsn.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\private.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\special.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\type_gen.rs
+
+E:\Nirjhar\com\Coding_Journey\WebDev\fullstack-rust-live\backend\target\debug\deps\libpostgres_types-2aae8b46db2becd2.rmeta: C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\lib.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\pg_lsn.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\private.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\special.rs C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\type_gen.rs
+
+C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\lib.rs:
+C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\pg_lsn.rs:
+C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\private.rs:
+C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\special.rs:
+C:\Users\Nirjhar\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\postgres-types-0.2.9\src\type_gen.rs:
